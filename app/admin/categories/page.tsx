@@ -17,6 +17,7 @@ import {
   DialogDescription 
 } from "@/components/ui/dialog"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
+import { ImageUpload } from "@/components/image-upload"
 import { Plus, Loader2, Pencil, Trash2, AlertTriangle } from "lucide-react"
 import useSWR, { mutate } from "swr"
 

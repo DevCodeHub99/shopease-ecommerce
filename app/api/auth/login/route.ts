@@ -56,6 +56,11 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: "Invalid credentials" }, { status: 401 })
     }
 
+    // Block admin users from using this route
+    if (user.role === "admin") {
+      return NextResponse.json({ error: "Invalid credentials" }, { status: 401 })
+    }
+
     // Check account status
     if (user.accountStatus === "blocked") {
       return NextResponse.json({ 

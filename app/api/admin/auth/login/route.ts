@@ -28,16 +28,14 @@ export async function POST(request: NextRequest) {
     }
 
     const db = await getDatabase()
-    const user = await db.collection("users").findOne({ email: sanitizedEmail })
+    // Only find admin users - non-admins are invisible on this route
+    const user = await db.collection("users").findOne({ 
+      email: sanitizedEmail,
+      role: "admin"
+    })
 
-    // Check if user exists
     if (!user) {
       return NextResponse.json({ error: "Invalid credentials" }, { status: 401 })
-    }
-
-    // Check if user is admin
-    if (user.role !== "admin") {
-      return NextResponse.json({ error: "Access denied. Admin only." }, { status: 403 })
     }
 
     // Verify password

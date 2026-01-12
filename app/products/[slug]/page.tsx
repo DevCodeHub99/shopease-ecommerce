@@ -224,18 +224,18 @@ export default function ProductDetailPage({ params }: { params: Promise<{ slug: 
               <Separator />
 
               {/* Trust Signals */}
-              <div className="grid grid-cols-3 gap-4 text-center">
+              <div className="flex justify-around sm:grid sm:grid-cols-3 gap-2 sm:gap-4 text-center">
                 <div className="space-y-1">
-                  <Truck className="h-6 w-6 mx-auto text-muted-foreground" />
-                  <p className="text-xs text-muted-foreground">Free Delivery over ₹500</p>
+                  <Truck className="h-5 w-5 sm:h-6 sm:w-6 mx-auto text-muted-foreground" />
+                  <p className="text-[10px] sm:text-xs text-muted-foreground leading-tight">Free Delivery<br className="sm:hidden" /> over ₹500</p>
                 </div>
                 <div className="space-y-1">
-                  <RefreshCw className="h-6 w-6 mx-auto text-muted-foreground" />
-                  <p className="text-xs text-muted-foreground">7 Day Returns</p>
+                  <RefreshCw className="h-5 w-5 sm:h-6 sm:w-6 mx-auto text-muted-foreground" />
+                  <p className="text-[10px] sm:text-xs text-muted-foreground leading-tight">7 Day<br className="sm:hidden" /> Returns</p>
                 </div>
                 <div className="space-y-1">
-                  <ShieldCheck className="h-6 w-6 mx-auto text-muted-foreground" />
-                  <p className="text-xs text-muted-foreground">Secure Payment</p>
+                  <ShieldCheck className="h-5 w-5 sm:h-6 sm:w-6 mx-auto text-muted-foreground" />
+                  <p className="text-[10px] sm:text-xs text-muted-foreground leading-tight">Secure<br className="sm:hidden" /> Payment</p>
                 </div>
               </div>
             </div>

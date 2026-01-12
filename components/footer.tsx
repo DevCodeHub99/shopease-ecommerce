@@ -38,34 +38,34 @@ export function Footer() {
     <footer className="bg-primary text-primary-foreground">
       {/* Trust Indicators */}
       <div className="border-b border-primary-foreground/10">
-        <div className="container mx-auto px-4 py-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            <div className="flex items-center gap-3">
-              <ShieldCheck className="h-8 w-8 shrink-0" />
+        <div className="container mx-auto px-4 py-6 sm:py-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+            <div className="flex flex-col sm:flex-row items-center sm:items-start gap-2 sm:gap-3 text-center sm:text-left">
+              <ShieldCheck className="h-6 w-6 sm:h-8 sm:w-8 shrink-0" />
               <div>
-                <p className="font-medium">Secure Payments</p>
-                <p className="text-sm opacity-80">100% Protected</p>
+                <p className="font-medium text-sm sm:text-base">Secure Payments</p>
+                <p className="text-xs sm:text-sm opacity-80">100% Protected</p>
               </div>
             </div>
-            <div className="flex items-center gap-3">
-              <Truck className="h-8 w-8 shrink-0" />
+            <div className="flex flex-col sm:flex-row items-center sm:items-start gap-2 sm:gap-3 text-center sm:text-left">
+              <Truck className="h-6 w-6 sm:h-8 sm:w-8 shrink-0" />
               <div>
-                <p className="font-medium">Fast Delivery</p>
-                <p className="text-sm opacity-80">Free over ₹500</p>
+                <p className="font-medium text-sm sm:text-base">Fast Delivery</p>
+                <p className="text-xs sm:text-sm opacity-80">Free over ₹500</p>
               </div>
             </div>
-            <div className="flex items-center gap-3">
-              <RefreshCw className="h-8 w-8 shrink-0" />
+            <div className="flex flex-col sm:flex-row items-center sm:items-start gap-2 sm:gap-3 text-center sm:text-left">
+              <RefreshCw className="h-6 w-6 sm:h-8 sm:w-8 shrink-0" />
               <div>
-                <p className="font-medium">Easy Returns</p>
-                <p className="text-sm opacity-80">7-day return policy</p>
+                <p className="font-medium text-sm sm:text-base">Easy Returns</p>
+                <p className="text-xs sm:text-sm opacity-80">7-day return policy</p>
               </div>
             </div>
-            <div className="flex items-center gap-3">
-              <Headphones className="h-8 w-8 shrink-0" />
+            <div className="flex flex-col sm:flex-row items-center sm:items-start gap-2 sm:gap-3 text-center sm:text-left">
+              <Headphones className="h-6 w-6 sm:h-8 sm:w-8 shrink-0" />
               <div>
-                <p className="font-medium">24/7 Support</p>
-                <p className="text-sm opacity-80">We are here to help</p>
+                <p className="font-medium text-sm sm:text-base">24/7 Support</p>
+                <p className="text-xs sm:text-sm opacity-80">We are here to help</p>
               </div>
             </div>
           </div>

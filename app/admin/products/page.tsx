@@ -13,6 +13,7 @@ import { Switch } from "@/components/ui/switch"
 import { Badge } from "@/components/ui/badge"
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
+import { ImageUpload } from "@/components/image-upload"
 import { Plus, Pencil, Trash2, Search, Loader2 } from "lucide-react"
 import useSWR, { mutate } from "swr"
 
@@ -255,12 +256,12 @@ export default function AdminProductsPage() {
                 </div>
               </div>
               <div className="space-y-2">
-                <Label htmlFor="images">Image URL</Label>
-                <Input
-                  id="images"
-                  value={form.images[0] || ""}
-                  onChange={(e) => setForm({ ...form, images: e.target.value ? [e.target.value] : [] })}
-                  placeholder="https://..."
+                <Label>Product Images</Label>
+                <ImageUpload
+                  images={form.images}
+                  onChange={(images) => setForm({ ...form, images })}
+                  maxImages={5}
+                  folder="products"
                 />
               </div>
               <div className="flex gap-6">

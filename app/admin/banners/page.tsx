@@ -11,6 +11,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue, SelectGr
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
+import { ImageUpload } from "@/components/image-upload"
 import { 
   Plus, Pencil, Trash2, Loader2, Eye, EyeOff, 
   ImageIcon, Link as LinkIcon, ArrowUp, ArrowDown, AlertTriangle
@@ -330,14 +331,14 @@ export default function AdminBannersPage() {
               </div>
             </div>
             <div className="space-y-2">
-              <Label htmlFor="image">Image URL</Label>
-              <Input id="image" value={form.image} onChange={(e) => setForm({ ...form, image: e.target.value })} placeholder="https://example.com/banner.jpg" />
+              <Label>Banner Image</Label>
+              <ImageUpload
+                images={form.image ? [form.image] : []}
+                onChange={(images) => setForm({ ...form, image: images[0] || "" })}
+                maxImages={1}
+                folder="banners"
+              />
               <p className="text-xs text-muted-foreground">Recommended: 1920x600 pixels</p>
-              {form.image && (
-                <div className="relative w-full h-40 rounded-lg overflow-hidden bg-secondary mt-2">
-                  <Image src={form.image} alt="Preview" fill className="object-cover" onError={(e) => { (e.target as HTMLImageElement).src = "/placeholder.svg" }} />
-                </div>
-              )}
             </div>
             <div className="flex items-center gap-2">
               <Switch id="isActive" checked={form.isActive} onCheckedChange={(v) => setForm({ ...form, isActive: v })} />

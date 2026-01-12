@@ -104,21 +104,21 @@ export function ProductCard({ product }: ProductCardProps) {
             </div>
           )}
         </div>
-        <div className="p-4">
-          <h3 className="font-medium text-base truncate mb-2 group-hover:text-accent transition-colors" title={product.name}>
+        <div className="p-3 sm:p-4">
+          <h3 className="font-medium text-sm sm:text-base truncate mb-2 group-hover:text-accent transition-colors" title={product.name}>
             {product.name}
           </h3>
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex items-baseline gap-2">
-              <span className="font-bold text-lg">₹{(product.discountPrice || product.price).toLocaleString()}</span>
+          <div className="flex items-center justify-between gap-1 sm:gap-2">
+            <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-2 min-w-0">
+              <span className="font-bold text-base sm:text-lg truncate">₹{(product.discountPrice || product.price).toLocaleString()}</span>
               {product.discountPrice && (
-                <span className="text-sm text-muted-foreground line-through">₹{product.price.toLocaleString()}</span>
+                <span className="text-xs sm:text-sm text-muted-foreground line-through truncate">₹{product.price.toLocaleString()}</span>
               )}
             </div>
             <Button
               size="icon"
               variant={added ? "default" : "secondary"}
-              className="shrink-0"
+              className="shrink-0 h-8 w-8 sm:h-9 sm:w-9"
               onClick={handleAddToCart}
               disabled={product.stock === 0}
             >

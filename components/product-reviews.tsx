@@ -233,18 +233,20 @@ export function ProductReviews({ productSlug }: ProductReviewsProps) {
 
       {/* Stats */}
       {stats && stats.total > 0 && (
-        <div className="grid md:grid-cols-[200px_1fr] gap-6 p-4 bg-secondary/30 rounded-lg">
-          <div className="text-center">
-            <div className="text-4xl font-bold">{stats.average}</div>
-            <StarRating value={stats.average} />
-            <p className="text-sm text-muted-foreground mt-1">{stats.total} reviews</p>
+        <div className="grid grid-cols-1 sm:grid-cols-[160px_1fr] md:grid-cols-[200px_1fr] gap-4 sm:gap-6 p-4 bg-secondary/30 rounded-lg">
+          <div className="text-center sm:text-left flex sm:flex-col items-center sm:items-center justify-center gap-3 sm:gap-1">
+            <div className="text-3xl sm:text-4xl font-bold">{stats.average}</div>
+            <div>
+              <StarRating value={stats.average} />
+              <p className="text-xs sm:text-sm text-muted-foreground mt-1">{stats.total} reviews</p>
+            </div>
           </div>
-          <div className="space-y-2">
+          <div className="space-y-1.5 sm:space-y-2">
             {[5, 4, 3, 2, 1].map((star) => (
               <div key={star} className="flex items-center gap-2">
-                <span className="text-sm w-8">{star} ★</span>
-                <Progress value={(stats.distribution[star] / stats.total) * 100} className="h-2 flex-1" />
-                <span className="text-sm text-muted-foreground w-8">{stats.distribution[star]}</span>
+                <span className="text-xs sm:text-sm w-6 sm:w-8">{star} ★</span>
+                <Progress value={(stats.distribution[star] / stats.total) * 100} className="h-1.5 sm:h-2 flex-1" />
+                <span className="text-xs sm:text-sm text-muted-foreground w-6 sm:w-8">{stats.distribution[star]}</span>
               </div>
             ))}
           </div>
@@ -253,16 +255,16 @@ export function ProductReviews({ productSlug }: ProductReviewsProps) {
 
       {/* Sort */}
       {reviews.length > 0 && (
-        <div className="flex gap-2">
+        <div className="flex gap-2 overflow-x-auto pb-2 -mx-1 px-1">
           {["newest", "helpful", "highest", "lowest"].map((s) => (
             <Button
               key={s}
               variant={sort === s ? "default" : "outline"}
               size="sm"
               onClick={() => setSort(s)}
-              className="capitalize"
+              className="capitalize shrink-0 text-xs sm:text-sm"
             >
-              {s === "newest" ? "Most Recent" : s === "helpful" ? "Most Helpful" : s === "highest" ? "Highest Rated" : "Lowest Rated"}
+              {s === "newest" ? "Recent" : s === "helpful" ? "Helpful" : s === "highest" ? "Highest" : "Lowest"}
             </Button>
           ))}
         </div>

@@ -355,14 +355,14 @@ export default function CheckoutPage() {
                   {/* Items */}
                   <div className="space-y-3 mb-4">
                     {items.map((item) => (
-                      <div key={item.productId} className="flex gap-3">
-                        <div className="relative w-16 h-16 rounded-md overflow-hidden bg-secondary shrink-0">
+                      <div key={item.productId} className="flex gap-2 sm:gap-3">
+                        <div className="relative w-12 h-12 sm:w-16 sm:h-16 rounded-md overflow-hidden bg-secondary shrink-0">
                           <Image src={item.image || "/placeholder.svg"} alt={item.name} fill className="object-cover" />
                         </div>
                         <div className="flex-1 min-w-0">
-                          <p className="text-sm font-medium truncate">{item.name}</p>
-                          <p className="text-sm text-muted-foreground">Qty: {item.quantity}</p>
-                          <p className="text-sm font-medium">₹{(item.price * item.quantity).toLocaleString()}</p>
+                          <p className="text-xs sm:text-sm font-medium truncate">{item.name}</p>
+                          <p className="text-xs sm:text-sm text-muted-foreground">Qty: {item.quantity}</p>
+                          <p className="text-xs sm:text-sm font-medium">₹{(item.price * item.quantity).toLocaleString()}</p>
                         </div>
                       </div>
                     ))}

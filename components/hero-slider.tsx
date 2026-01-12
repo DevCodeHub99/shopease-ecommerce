@@ -127,27 +127,27 @@ export function HeroSlider() {
           <Button
             variant="ghost"
             size="icon"
-            className="absolute left-4 top-1/2 -translate-y-1/2 bg-card/80 hover:bg-card"
+            className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 bg-card/80 hover:bg-card h-8 w-8 sm:h-10 sm:w-10"
             onClick={prev}
           >
-            <ChevronLeft className="h-6 w-6" />
+            <ChevronLeft className="h-4 w-4 sm:h-6 sm:w-6" />
           </Button>
           <Button
             variant="ghost"
             size="icon"
-            className="absolute right-4 top-1/2 -translate-y-1/2 bg-card/80 hover:bg-card"
+            className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 bg-card/80 hover:bg-card h-8 w-8 sm:h-10 sm:w-10"
             onClick={next}
           >
-            <ChevronRight className="h-6 w-6" />
+            <ChevronRight className="h-4 w-4 sm:h-6 sm:w-6" />
           </Button>
 
           {/* Dots */}
-          <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+          <div className="absolute bottom-3 sm:bottom-4 left-1/2 -translate-x-1/2 flex gap-1.5 sm:gap-2">
             {banners.map((_, index) => (
               <button
                 key={index}
                 onClick={() => goTo(index)}
-                className={`w-2 h-2 rounded-full transition-all ${index === current ? "w-6 bg-accent" : "bg-card/60"}`}
+                className={`w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full transition-all ${index === current ? "w-4 sm:w-6 bg-accent" : "bg-card/60"}`}
               />
             ))}
           </div>

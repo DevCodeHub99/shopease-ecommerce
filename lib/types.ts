@@ -33,6 +33,7 @@ export interface User {
   role: "user" | "admin"
   phone?: string
   profilePicture?: string
+  profilePicturePublicId?: string
   addresses: Address[]
   wishlist: string[]
   isVerified?: boolean

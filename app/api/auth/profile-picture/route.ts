@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server"
 import { getDatabase } from "@/lib/mongodb"
 import { verifyAuth, isAuthError } from "@/lib/auth"
+import { uploadImage, deleteImage } from "@/lib/cloudinary"
 import { ObjectId } from "mongodb"
 
 export async function POST(request: NextRequest) {
@@ -28,18 +29,36 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: "File too large. Max 2MB allowed" }, { status: 400 })
     }
 
-    // Convert to base64 for storage (for simplicity - in production use cloud storage)
+    // Convert to base64 for Cloudinary upload
     const bytes = await file.arrayBuffer()
     const buffer = Buffer.from(bytes)
     const base64 = `data:${file.type};base64,${buffer.toString("base64")}`
 
+    // Upload to Cloudinary
+    const { url, publicId } = await uploadImage(base64, "profile-pictures")
+
+    // Get current user to check for existing profile picture
     const db = await getDatabase()
+    const user = await db.collection("users").findOne({ _id: new ObjectId(auth.userId) })
+    
+    // Delete old profile picture from Cloudinary if exists
+    if (user?.profilePicturePublicId) {
+      await deleteImage(user.profilePicturePublicId)
+    }
+
+    // Update user with new profile picture URL
     await db.collection("users").updateOne(
       { _id: new ObjectId(auth.userId) },
-      { $set: { profilePicture: base64, updatedAt: new Date() } }
+      { 
+        $set: { 
+          profilePicture: url, 
+          profilePicturePublicId: publicId,
+          updatedAt: new Date() 
+        } 
+      }
     )
 
-    return NextResponse.json({ success: true, profilePicture: base64 })
+    return NextResponse.json({ success: true, profilePicture: url })
   } catch (error) {
     console.error("Profile picture upload error:", error)
     return NextResponse.json({ error: "Internal server error" }, { status: 500 })
@@ -54,9 +73,20 @@ export async function DELETE() {
     }
 
     const db = await getDatabase()
+    const user = await db.collection("users").findOne({ _id: new ObjectId(auth.userId) })
+
+    // Delete from Cloudinary if exists
+    if (user?.profilePicturePublicId) {
+      await deleteImage(user.profilePicturePublicId)
+    }
+
+    // Remove from database
     await db.collection("users").updateOne(
       { _id: new ObjectId(auth.userId) },
-      { $unset: { profilePicture: "" }, $set: { updatedAt: new Date() } }
+      { 
+        $unset: { profilePicture: "", profilePicturePublicId: "" }, 
+        $set: { updatedAt: new Date() } 
+      }
     )
 
     return NextResponse.json({ success: true })
