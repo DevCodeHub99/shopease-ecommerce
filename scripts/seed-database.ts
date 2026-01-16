@@ -24,58 +24,58 @@ const hoursAgo = (hours: number) => new Date(Date.now() - hours * 60 * 60 * 1000
 // ============== CATEGORIES ==============
 
 const categories = [
-  { name: "Electronics", slug: "electronics", description: "Smartphones, laptops, gadgets and more", image: "/categories/electronics.png" },
-  { name: "Fashion", slug: "fashion", description: "Clothing, accessories, and footwear", image: "/categories/fashion.png" },
-  { name: "Home & Living", slug: "home-living", description: "Furniture, decor, and home essentials", image: "/categories/home-living.png" },
-  { name: "Beauty", slug: "beauty", description: "Skincare, makeup, and personal care", image: "/categories/beauty.png" },
-  { name: "Sports", slug: "sports", description: "Sports equipment and fitness gear", image: "/categories/sports.png" },
-  { name: "Books", slug: "books", description: "Fiction, non-fiction, and educational books", image: "/categories/books.png" },
+  { name: "Electronics", slug: "electronics", description: "Smartphones, laptops, gadgets and more", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+  { name: "Fashion", slug: "fashion", description: "Clothing, accessories, and footwear", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+  { name: "Home & Living", slug: "home-living", description: "Furniture, decor, and home essentials", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+  { name: "Beauty", slug: "beauty", description: "Skincare, makeup, and personal care", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+  { name: "Sports", slug: "sports", description: "Sports equipment and fitness gear", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+  { name: "Books", slug: "books", description: "Fiction, non-fiction, and educational books", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
 ]
 
 // ============== PRODUCTS (30 items - 5 per category) ==============
 
 const products = [
   // Electronics
-  { name: "Wireless Bluetooth Headphones", slug: "wireless-bluetooth-headphones", description: "Premium wireless headphones with active noise cancellation, 30-hour battery life, and crystal-clear audio quality.", shortDescription: "Premium ANC headphones with 30hr battery", price: 4999, discountPrice: 3499, images: ["/products/headphones.png"], category: "electronics", stock: 50, featured: true, isNew: true, sales: 150, avgRating: 4.5, reviewCount: 12 },
-  { name: "Smart LED TV 55\"", slug: "smart-led-tv-55", description: "55-inch 4K Ultra HD Smart TV with HDR, built-in streaming apps, and voice control.", shortDescription: "55\" 4K Smart TV with HDR", price: 45999, discountPrice: 39999, images: ["/products/tv.png"], category: "electronics", stock: 20, featured: true, isNew: false, sales: 80, avgRating: 4.8, reviewCount: 8 },
-  { name: "Smartphone Pro Max", slug: "smartphone-pro-max", description: "Latest flagship smartphone with 108MP camera, 5G connectivity, and AMOLED display.", shortDescription: "Flagship phone with 108MP camera", price: 79999, discountPrice: undefined, images: ["/products/smartphone.png"], category: "electronics", stock: 35, featured: true, isNew: true, sales: 200, avgRating: 4.7, reviewCount: 25 },
-  { name: "Laptop Ultra Slim", slug: "laptop-ultra-slim", description: "Ultra-thin laptop with Intel i7, 16GB RAM, 512GB SSD. Perfect for professionals.", shortDescription: "i7 16GB RAM Ultra Slim Laptop", price: 89999, discountPrice: 79999, images: ["/products/laptop.png"], category: "electronics", stock: 15, featured: true, isNew: true, sales: 45, avgRating: 4.6, reviewCount: 15 },
-  { name: "Wireless Earbuds Pro", slug: "wireless-earbuds-pro", description: "True wireless earbuds with ANC, 24hr battery with case, IPX5 water resistant.", shortDescription: "TWS earbuds with ANC", price: 2999, discountPrice: 2499, images: ["/products/earbuds.png"], category: "electronics", stock: 3, featured: false, isNew: true, sales: 320, avgRating: 4.3, reviewCount: 45 }, // Low stock
+  { name: "Wireless Bluetooth Headphones", slug: "wireless-bluetooth-headphones", description: "Premium wireless headphones with active noise cancellation, 30-hour battery life, and crystal-clear audio quality.", shortDescription: "Premium ANC headphones with 30hr battery", price: 4999, discountPrice: 3499, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "electronics", stock: 50, featured: true, isNew: true, sales: 150, avgRating: 4.5, reviewCount: 12 },
+  { name: "Smart LED TV 55\"", slug: "smart-led-tv-55", description: "55-inch 4K Ultra HD Smart TV with HDR, built-in streaming apps, and voice control.", shortDescription: "55\" 4K Smart TV with HDR", price: 45999, discountPrice: 39999, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "electronics", stock: 20, featured: true, isNew: false, sales: 80, avgRating: 4.8, reviewCount: 8 },
+  { name: "Smartphone Pro Max", slug: "smartphone-pro-max", description: "Latest flagship smartphone with 108MP camera, 5G connectivity, and AMOLED display.", shortDescription: "Flagship phone with 108MP camera", price: 79999, discountPrice: undefined, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "electronics", stock: 35, featured: true, isNew: true, sales: 200, avgRating: 4.7, reviewCount: 25 },
+  { name: "Laptop Ultra Slim", slug: "laptop-ultra-slim", description: "Ultra-thin laptop with Intel i7, 16GB RAM, 512GB SSD. Perfect for professionals.", shortDescription: "i7 16GB RAM Ultra Slim Laptop", price: 89999, discountPrice: 79999, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "electronics", stock: 15, featured: true, isNew: true, sales: 45, avgRating: 4.6, reviewCount: 15 },
+  { name: "Wireless Earbuds Pro", slug: "wireless-earbuds-pro", description: "True wireless earbuds with ANC, 24hr battery with case, IPX5 water resistant.", shortDescription: "TWS earbuds with ANC", price: 2999, discountPrice: 2499, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "electronics", stock: 3, featured: false, isNew: true, sales: 320, avgRating: 4.3, reviewCount: 45 }, // Low stock
 
   // Fashion
-  { name: "Premium Cotton T-Shirt", slug: "premium-cotton-tshirt", description: "Soft, breathable 100% organic cotton t-shirt. Perfect for everyday wear.", shortDescription: "100% organic cotton casual tee", price: 999, discountPrice: 699, images: ["/products/tshirt.png"], category: "fashion", stock: 100, featured: false, isNew: true, sales: 500, avgRating: 4.2, reviewCount: 65 },
-  { name: "Classic Denim Jeans", slug: "classic-denim-jeans", description: "Timeless denim jeans with comfortable stretch fit. Durable and stylish.", shortDescription: "Stretch fit classic denim", price: 2499, discountPrice: 1899, images: ["/products/jeans.png"], category: "fashion", stock: 75, featured: true, isNew: false, sales: 300, avgRating: 4.4, reviewCount: 38 },
-  { name: "Running Sneakers", slug: "running-sneakers", description: "Lightweight running shoes with cushioned sole and breathable mesh upper.", shortDescription: "Lightweight cushioned running shoes", price: 3999, discountPrice: 2999, images: ["/products/sneakers.png"], category: "fashion", stock: 60, featured: true, isNew: true, sales: 180, avgRating: 4.6, reviewCount: 22 },
-  { name: "Formal Blazer", slug: "formal-blazer", description: "Slim fit formal blazer perfect for office and special occasions.", shortDescription: "Slim fit formal blazer", price: 5999, discountPrice: 4499, images: ["/products/blazer.png"], category: "fashion", stock: 2, featured: false, isNew: false, sales: 85, avgRating: 4.1, reviewCount: 11 }, // Low stock
-  { name: "Leather Wallet", slug: "leather-wallet", description: "Genuine leather wallet with multiple card slots and RFID protection.", shortDescription: "Genuine leather RFID wallet", price: 1499, discountPrice: 999, images: ["/products/wallet.png"], category: "fashion", stock: 120, featured: false, isNew: true, sales: 220, avgRating: 4.5, reviewCount: 30 },
+  { name: "Premium Cotton T-Shirt", slug: "premium-cotton-tshirt", description: "Soft, breathable 100% organic cotton t-shirt. Perfect for everyday wear.", shortDescription: "100% organic cotton casual tee", price: 999, discountPrice: 699, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "fashion", stock: 100, featured: false, isNew: true, sales: 500, avgRating: 4.2, reviewCount: 65 },
+  { name: "Classic Denim Jeans", slug: "classic-denim-jeans", description: "Timeless denim jeans with comfortable stretch fit. Durable and stylish.", shortDescription: "Stretch fit classic denim", price: 2499, discountPrice: 1899, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "fashion", stock: 75, featured: true, isNew: false, sales: 300, avgRating: 4.4, reviewCount: 38 },
+  { name: "Running Sneakers", slug: "running-sneakers", description: "Lightweight running shoes with cushioned sole and breathable mesh upper.", shortDescription: "Lightweight cushioned running shoes", price: 3999, discountPrice: 2999, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "fashion", stock: 60, featured: true, isNew: true, sales: 180, avgRating: 4.6, reviewCount: 22 },
+  { name: "Formal Blazer", slug: "formal-blazer", description: "Slim fit formal blazer perfect for office and special occasions.", shortDescription: "Slim fit formal blazer", price: 5999, discountPrice: 4499, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "fashion", stock: 2, featured: false, isNew: false, sales: 85, avgRating: 4.1, reviewCount: 11 }, // Low stock
+  { name: "Leather Wallet", slug: "leather-wallet", description: "Genuine leather wallet with multiple card slots and RFID protection.", shortDescription: "Genuine leather RFID wallet", price: 1499, discountPrice: 999, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "fashion", stock: 120, featured: false, isNew: true, sales: 220, avgRating: 4.5, reviewCount: 30 },
 
   // Home & Living
-  { name: "Modern Table Lamp", slug: "modern-table-lamp", description: "Elegant table lamp with adjustable brightness and warm white light.", shortDescription: "Adjustable brightness modern lamp", price: 1499, discountPrice: 1199, images: ["/products/lamp.png"], category: "home-living", stock: 40, featured: false, isNew: true, sales: 90, avgRating: 4.3, reviewCount: 18 },
-  { name: "Cozy Throw Blanket", slug: "cozy-throw-blanket", description: "Super soft fleece throw blanket. Perfect for snuggling on the couch.", shortDescription: "Soft fleece throw blanket", price: 999, discountPrice: undefined, images: ["/products/blanket.png"], category: "home-living", stock: 80, featured: true, isNew: false, sales: 150, avgRating: 4.7, reviewCount: 28 },
-  { name: "Ceramic Dinner Set", slug: "ceramic-dinner-set", description: "24-piece premium ceramic dinner set. Microwave and dishwasher safe.", shortDescription: "24-piece ceramic dinner set", price: 3999, discountPrice: 2999, images: ["/products/dinner-set.png"], category: "home-living", stock: 25, featured: true, isNew: false, sales: 65, avgRating: 4.4, reviewCount: 14 },
-  { name: "Wall Art Canvas", slug: "wall-art-canvas", description: "Modern abstract wall art canvas. Ready to hang, adds elegance to any room.", shortDescription: "Modern abstract wall canvas", price: 1999, discountPrice: 1499, images: ["/products/wall-art.png"], category: "home-living", stock: 50, featured: false, isNew: true, sales: 110, avgRating: 4.2, reviewCount: 9 },
-  { name: "Scented Candle Set", slug: "scented-candle-set", description: "Set of 4 premium scented candles. Lavender, vanilla, rose, and ocean breeze.", shortDescription: "4-piece scented candle set", price: 799, discountPrice: 599, images: ["/products/candles.png"], category: "home-living", stock: 0, featured: false, isNew: false, sales: 180, avgRating: 4.6, reviewCount: 35 }, // Out of stock
+  { name: "Modern Table Lamp", slug: "modern-table-lamp", description: "Elegant table lamp with adjustable brightness and warm white light.", shortDescription: "Adjustable brightness modern lamp", price: 1499, discountPrice: 1199, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "home-living", stock: 40, featured: false, isNew: true, sales: 90, avgRating: 4.3, reviewCount: 18 },
+  { name: "Cozy Throw Blanket", slug: "cozy-throw-blanket", description: "Super soft fleece throw blanket. Perfect for snuggling on the couch.", shortDescription: "Soft fleece throw blanket", price: 999, discountPrice: undefined, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "home-living", stock: 80, featured: true, isNew: false, sales: 150, avgRating: 4.7, reviewCount: 28 },
+  { name: "Ceramic Dinner Set", slug: "ceramic-dinner-set", description: "24-piece premium ceramic dinner set. Microwave and dishwasher safe.", shortDescription: "24-piece ceramic dinner set", price: 3999, discountPrice: 2999, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "home-living", stock: 25, featured: true, isNew: false, sales: 65, avgRating: 4.4, reviewCount: 14 },
+  { name: "Wall Art Canvas", slug: "wall-art-canvas", description: "Modern abstract wall art canvas. Ready to hang, adds elegance to any room.", shortDescription: "Modern abstract wall canvas", price: 1999, discountPrice: 1499, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "home-living", stock: 50, featured: false, isNew: true, sales: 110, avgRating: 4.2, reviewCount: 9 },
+  { name: "Scented Candle Set", slug: "scented-candle-set", description: "Set of 4 premium scented candles. Lavender, vanilla, rose, and ocean breeze.", shortDescription: "4-piece scented candle set", price: 799, discountPrice: 599, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "home-living", stock: 0, featured: false, isNew: false, sales: 180, avgRating: 4.6, reviewCount: 35 }, // Out of stock
 
   // Beauty
-  { name: "Vitamin C Serum", slug: "vitamin-c-serum", description: "Brightening vitamin C serum with hyaluronic acid. Reduces dark spots.", shortDescription: "Brightening serum with HA", price: 899, discountPrice: 699, images: ["/products/serum.png"], category: "beauty", stock: 100, featured: true, isNew: true, sales: 400, avgRating: 4.8, reviewCount: 52 },
-  { name: "Matte Lipstick Set", slug: "matte-lipstick-set", description: "Set of 6 long-lasting matte lipsticks in versatile shades.", shortDescription: "6-piece matte lipstick collection", price: 1299, discountPrice: 999, images: ["/products/lipstick.png"], category: "beauty", stock: 55, featured: false, isNew: false, sales: 220, avgRating: 4.3, reviewCount: 28 },
-  { name: "Face Moisturizer SPF30", slug: "face-moisturizer-spf30", description: "Daily moisturizer with SPF30 sun protection. Lightweight, non-greasy formula.", shortDescription: "Daily moisturizer with SPF30", price: 699, discountPrice: 549, images: ["/products/moisturizer.png"], category: "beauty", stock: 80, featured: true, isNew: true, sales: 350, avgRating: 4.5, reviewCount: 42 },
-  { name: "Hair Care Kit", slug: "hair-care-kit", description: "Complete hair care kit with shampoo, conditioner, and hair serum.", shortDescription: "Shampoo, conditioner & serum kit", price: 1499, discountPrice: 1199, images: ["/products/haircare.png"], category: "beauty", stock: 45, featured: false, isNew: false, sales: 130, avgRating: 4.1, reviewCount: 16 },
-  { name: "Perfume Gift Set", slug: "perfume-gift-set", description: "Luxury perfume gift set with 3 signature fragrances. Long-lasting scent.", shortDescription: "3-piece luxury perfume set", price: 2999, discountPrice: 2499, images: ["/products/perfume.png"], category: "beauty", stock: 35, featured: true, isNew: true, sales: 95, avgRating: 4.7, reviewCount: 19 },
+  { name: "Vitamin C Serum", slug: "vitamin-c-serum", description: "Brightening vitamin C serum with hyaluronic acid. Reduces dark spots.", shortDescription: "Brightening serum with HA", price: 899, discountPrice: 699, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "beauty", stock: 100, featured: true, isNew: true, sales: 400, avgRating: 4.8, reviewCount: 52 },
+  { name: "Matte Lipstick Set", slug: "matte-lipstick-set", description: "Set of 6 long-lasting matte lipsticks in versatile shades.", shortDescription: "6-piece matte lipstick collection", price: 1299, discountPrice: 999, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "beauty", stock: 55, featured: false, isNew: false, sales: 220, avgRating: 4.3, reviewCount: 28 },
+  { name: "Face Moisturizer SPF30", slug: "face-moisturizer-spf30", description: "Daily moisturizer with SPF30 sun protection. Lightweight, non-greasy formula.", shortDescription: "Daily moisturizer with SPF30", price: 699, discountPrice: 549, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "beauty", stock: 80, featured: true, isNew: true, sales: 350, avgRating: 4.5, reviewCount: 42 },
+  { name: "Hair Care Kit", slug: "hair-care-kit", description: "Complete hair care kit with shampoo, conditioner, and hair serum.", shortDescription: "Shampoo, conditioner & serum kit", price: 1499, discountPrice: 1199, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "beauty", stock: 45, featured: false, isNew: false, sales: 130, avgRating: 4.1, reviewCount: 16 },
+  { name: "Perfume Gift Set", slug: "perfume-gift-set", description: "Luxury perfume gift set with 3 signature fragrances. Long-lasting scent.", shortDescription: "3-piece luxury perfume set", price: 2999, discountPrice: 2499, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "beauty", stock: 35, featured: true, isNew: true, sales: 95, avgRating: 4.7, reviewCount: 19 },
 
   // Sports
-  { name: "Yoga Mat Premium", slug: "yoga-mat-premium", description: "Extra thick eco-friendly yoga mat with non-slip surface.", shortDescription: "Extra thick non-slip yoga mat", price: 1499, discountPrice: 1099, images: ["/products/yoga-mat.png"], category: "sports", stock: 70, featured: true, isNew: true, sales: 130, avgRating: 4.6, reviewCount: 24 },
-  { name: "Adjustable Dumbbells", slug: "adjustable-dumbbells", description: "Space-saving adjustable dumbbells from 2.5kg to 24kg.", shortDescription: "2.5-24kg adjustable dumbbells", price: 8999, discountPrice: 7499, images: ["/products/dumbbells.png"], category: "sports", stock: 25, featured: true, isNew: false, sales: 60, avgRating: 4.8, reviewCount: 12 },
-  { name: "Resistance Bands Set", slug: "resistance-bands-set", description: "Set of 5 resistance bands with different strengths. Includes carry bag.", shortDescription: "5-piece resistance bands set", price: 799, discountPrice: 599, images: ["/products/bands.png"], category: "sports", stock: 100, featured: false, isNew: true, sales: 280, avgRating: 4.4, reviewCount: 38 },
-  { name: "Sports Water Bottle", slug: "sports-water-bottle", description: "1L insulated sports water bottle. Keeps drinks cold for 24 hours.", shortDescription: "1L insulated water bottle", price: 599, discountPrice: 449, images: ["/products/bottle.png"], category: "sports", stock: 150, featured: false, isNew: false, sales: 420, avgRating: 4.5, reviewCount: 55 },
-  { name: "Fitness Tracker Watch", slug: "fitness-tracker-watch", description: "Smart fitness tracker with heart rate monitor, step counter, and sleep tracking.", shortDescription: "Smart fitness tracker watch", price: 3999, discountPrice: 2999, images: ["/products/fitness-watch.png"], category: "sports", stock: 4, featured: true, isNew: true, sales: 175, avgRating: 4.3, reviewCount: 31 }, // Low stock
+  { name: "Yoga Mat Premium", slug: "yoga-mat-premium", description: "Extra thick eco-friendly yoga mat with non-slip surface.", shortDescription: "Extra thick non-slip yoga mat", price: 1499, discountPrice: 1099, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "sports", stock: 70, featured: true, isNew: true, sales: 130, avgRating: 4.6, reviewCount: 24 },
+  { name: "Adjustable Dumbbells", slug: "adjustable-dumbbells", description: "Space-saving adjustable dumbbells from 2.5kg to 24kg.", shortDescription: "2.5-24kg adjustable dumbbells", price: 8999, discountPrice: 7499, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "sports", stock: 25, featured: true, isNew: false, sales: 60, avgRating: 4.8, reviewCount: 12 },
+  { name: "Resistance Bands Set", slug: "resistance-bands-set", description: "Set of 5 resistance bands with different strengths. Includes carry bag.", shortDescription: "5-piece resistance bands set", price: 799, discountPrice: 599, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "sports", stock: 100, featured: false, isNew: true, sales: 280, avgRating: 4.4, reviewCount: 38 },
+  { name: "Sports Water Bottle", slug: "sports-water-bottle", description: "1L insulated sports water bottle. Keeps drinks cold for 24 hours.", shortDescription: "1L insulated water bottle", price: 599, discountPrice: 449, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "sports", stock: 150, featured: false, isNew: false, sales: 420, avgRating: 4.5, reviewCount: 55 },
+  { name: "Fitness Tracker Watch", slug: "fitness-tracker-watch", description: "Smart fitness tracker with heart rate monitor, step counter, and sleep tracking.", shortDescription: "Smart fitness tracker watch", price: 3999, discountPrice: 2999, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "sports", stock: 4, featured: true, isNew: true, sales: 175, avgRating: 4.3, reviewCount: 31 }, // Low stock
 
   // Books
-  { name: "The Art of Productivity", slug: "art-of-productivity", description: "Bestselling guide to mastering productivity and achieving your goals.", shortDescription: "Bestselling productivity guide", price: 499, discountPrice: 399, images: ["/products/productivity-book.png"], category: "books", stock: 150, featured: true, isNew: true, sales: 350, avgRating: 4.7, reviewCount: 48 },
-  { name: "Cooking Masterclass", slug: "cooking-masterclass", description: "Comprehensive cookbook with 200+ recipes from around the world.", shortDescription: "200+ global recipes cookbook", price: 799, discountPrice: undefined, images: ["/products/cookbook.png"], category: "books", stock: 90, featured: false, isNew: false, sales: 180, avgRating: 4.4, reviewCount: 22 },
-  { name: "JavaScript Complete Guide", slug: "javascript-complete-guide", description: "Complete JavaScript programming guide from beginner to advanced.", shortDescription: "JS beginner to advanced guide", price: 899, discountPrice: 699, images: ["/products/js-book.png"], category: "books", stock: 60, featured: true, isNew: true, sales: 240, avgRating: 4.9, reviewCount: 35 },
-  { name: "Mystery Novel Collection", slug: "mystery-novel-collection", description: "Box set of 5 bestselling mystery novels. Perfect for thriller lovers.", shortDescription: "5-book mystery box set", price: 1499, discountPrice: 1199, images: ["/products/mystery-books.png"], category: "books", stock: 40, featured: false, isNew: false, sales: 95, avgRating: 4.5, reviewCount: 17 },
-  { name: "Self-Help Bundle", slug: "self-help-bundle", description: "Collection of 3 life-changing self-help books on mindset and success.", shortDescription: "3-book self-help collection", price: 999, discountPrice: 799, images: ["/products/self-help.png"], category: "books", stock: 70, featured: true, isNew: true, sales: 210, avgRating: 4.6, reviewCount: 29 },
+  { name: "The Art of Productivity", slug: "art-of-productivity", description: "Bestselling guide to mastering productivity and achieving your goals.", shortDescription: "Bestselling productivity guide", price: 499, discountPrice: 399, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "books", stock: 150, featured: true, isNew: true, sales: 350, avgRating: 4.7, reviewCount: 48 },
+  { name: "Cooking Masterclass", slug: "cooking-masterclass", description: "Comprehensive cookbook with 200+ recipes from around the world.", shortDescription: "200+ global recipes cookbook", price: 799, discountPrice: undefined, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "books", stock: 90, featured: false, isNew: false, sales: 180, avgRating: 4.4, reviewCount: 22 },
+  { name: "JavaScript Complete Guide", slug: "javascript-complete-guide", description: "Complete JavaScript programming guide from beginner to advanced.", shortDescription: "JS beginner to advanced guide", price: 899, discountPrice: 699, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "books", stock: 60, featured: true, isNew: true, sales: 240, avgRating: 4.9, reviewCount: 35 },
+  { name: "Mystery Novel Collection", slug: "mystery-novel-collection", description: "Box set of 5 bestselling mystery novels. Perfect for thriller lovers.", shortDescription: "5-book mystery box set", price: 1499, discountPrice: 1199, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "books", stock: 40, featured: false, isNew: false, sales: 95, avgRating: 4.5, reviewCount: 17 },
+  { name: "Self-Help Bundle", slug: "self-help-bundle", description: "Collection of 3 life-changing self-help books on mindset and success.", shortDescription: "3-book self-help collection", price: 999, discountPrice: 799, images: ["https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"], category: "books", stock: 70, featured: true, isNew: true, sales: 210, avgRating: 4.6, reviewCount: 29 },
 ]
 
 
@@ -84,25 +84,25 @@ const products = [
 const users = [
   // Admin
   { name: "Admin User", email: "admin@shopease.com", password: "Admin@123", role: "admin", isVerified: true, accountStatus: "active" },
-  
+
   // Active verified users
   { name: "Test User", email: "test@example.com", password: "Test@123", role: "user", isVerified: true, accountStatus: "active", twoFactorEnabled: false },
   { name: "John Doe", email: "john@example.com", password: "John@123", role: "user", isVerified: true, accountStatus: "active", twoFactorEnabled: true },
   { name: "Priya Sharma", email: "priya@example.com", password: "Priya@123", role: "user", isVerified: true, accountStatus: "active", twoFactorEnabled: false },
   { name: "Rahul Kumar", email: "rahul@example.com", password: "Rahul@123", role: "user", isVerified: true, accountStatus: "active", twoFactorEnabled: true },
-  
+
   // Unverified user (cannot use OTP login)
   { name: "New User", email: "newuser@example.com", password: "NewUser@123", role: "user", isVerified: false, accountStatus: "active" },
-  
+
   // Suspended user
   { name: "Suspended User", email: "suspended@example.com", password: "Suspended@123", role: "user", isVerified: true, accountStatus: "suspended", suspendedReason: "Multiple policy violations", suspendedAt: daysAgo(5) },
-  
+
   // Blocked user
   { name: "Blocked User", email: "blocked@example.com", password: "Blocked@123", role: "user", isVerified: true, accountStatus: "blocked", blockedReason: "Fraudulent activity detected", blockedAt: daysAgo(10) },
-  
+
   // Deleted user (soft deleted)
   { name: "Deleted User", email: "deleted@example.com", password: "Deleted@123", role: "user", isVerified: true, accountStatus: "deleted", isDeleted: true, deletedAt: daysAgo(15), deletionReason: "User requested deletion", deletionType: "self" },
-  
+
   // Admin-deleted user
   { name: "Banned User", email: "banned@example.com", password: "Banned@123", role: "user", isVerified: true, accountStatus: "deleted", isDeleted: true, deletedAt: daysAgo(20), deletionReason: "Repeated spam and abuse", deletionType: "admin" },
 ]
@@ -117,7 +117,7 @@ const banners = [
     cta: "Shop Now",
     link: "/products?featured=true",
     linkType: "featured",
-    image: "/banners/summer-sale.jpg",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&h=400&fit=crop",
     isActive: true,
     order: 1,
   },
@@ -128,7 +128,7 @@ const banners = [
     cta: "Explore",
     link: "/products?new=true",
     linkType: "new-arrivals",
-    image: "/banners/new-arrivals.jpg",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&h=400&fit=crop",
     isActive: true,
     order: 2,
   },
@@ -139,7 +139,7 @@ const banners = [
     cta: "View Deals",
     link: "/products?category=electronics",
     linkType: "category-electronics",
-    image: "/banners/electronics.jpg",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&h=400&fit=crop",
     isActive: true,
     order: 3,
   },
@@ -150,7 +150,7 @@ const banners = [
     cta: "Shop Beauty",
     link: "/products?category=beauty",
     linkType: "category-beauty",
-    image: "/banners/beauty.jpg",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&h=400&fit=crop",
     isActive: true,
     order: 4,
   },
@@ -161,7 +161,7 @@ const banners = [
     cta: "Shop Sports",
     link: "/products?category=sports",
     linkType: "category-sports",
-    image: "/banners/fitness.jpg",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&h=400&fit=crop",
     isActive: false, // Inactive banner
     order: 5,
   },
@@ -172,7 +172,7 @@ const banners = [
     cta: "Get in Touch",
     link: "/contact",
     linkType: "contact",
-    image: "/banners/contact.jpg",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&h=400&fit=crop",
     isActive: true,
     order: 6,
   },
@@ -324,8 +324,8 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: testUser.name,
       userEmail: testUser.email,
       items: [
-        { productId: "placeholder", name: "Wireless Bluetooth Headphones", price: 3499, quantity: 1, image: "/products/headphones.png" },
-        { productId: "placeholder", name: "Premium Cotton T-Shirt", price: 699, quantity: 2, image: "/products/tshirt.png" },
+        { productId: "placeholder", name: "Wireless Bluetooth Headphones", price: 3499, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+        { productId: "placeholder", name: "Premium Cotton T-Shirt", price: 699, quantity: 2, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 4897,
       shipping: 0,
@@ -345,7 +345,7 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: johnUser.name,
       userEmail: johnUser.email,
       items: [
-        { productId: "placeholder", name: "Laptop Ultra Slim", price: 79999, quantity: 1, image: "/products/laptop.png" },
+        { productId: "placeholder", name: "Laptop Ultra Slim", price: 79999, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 79999,
       shipping: 0,
@@ -368,8 +368,8 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: priyaUser.name,
       userEmail: priyaUser.email,
       items: [
-        { productId: "placeholder", name: "Vitamin C Serum", price: 699, quantity: 2, image: "/products/serum.png" },
-        { productId: "placeholder", name: "Face Moisturizer SPF30", price: 549, quantity: 1, image: "/products/moisturizer.png" },
+        { productId: "placeholder", name: "Vitamin C Serum", price: 699, quantity: 2, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+        { productId: "placeholder", name: "Face Moisturizer SPF30", price: 549, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 1947,
       shipping: 50,
@@ -392,8 +392,8 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: testUser.name,
       userEmail: testUser.email,
       items: [
-        { productId: "placeholder", name: "Yoga Mat Premium", price: 1099, quantity: 1, image: "/products/yoga-mat.png" },
-        { productId: "placeholder", name: "Resistance Bands Set", price: 599, quantity: 1, image: "/products/bands.png" },
+        { productId: "placeholder", name: "Yoga Mat Premium", price: 1099, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+        { productId: "placeholder", name: "Resistance Bands Set", price: 599, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 1698,
       shipping: 50,
@@ -415,8 +415,8 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: rahulUser.name,
       userEmail: rahulUser.email,
       items: [
-        { productId: "placeholder", name: "Adjustable Dumbbells", price: 7499, quantity: 1, image: "/products/dumbbells.png" },
-        { productId: "placeholder", name: "Sports Water Bottle", price: 449, quantity: 2, image: "/products/bottle.png" },
+        { productId: "placeholder", name: "Adjustable Dumbbells", price: 7499, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+        { productId: "placeholder", name: "Sports Water Bottle", price: 449, quantity: 2, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 8397,
       shipping: 0,
@@ -435,8 +435,8 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: johnUser.name,
       userEmail: johnUser.email,
       items: [
-        { productId: "placeholder", name: "JavaScript Complete Guide", price: 699, quantity: 1, image: "/products/js-book.png" },
-        { productId: "placeholder", name: "The Art of Productivity", price: 399, quantity: 1, image: "/products/productivity-book.png" },
+        { productId: "placeholder", name: "JavaScript Complete Guide", price: 699, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+        { productId: "placeholder", name: "The Art of Productivity", price: 399, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 1098,
       shipping: 50,
@@ -457,7 +457,7 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: priyaUser.name,
       userEmail: priyaUser.email,
       items: [
-        { productId: "placeholder", name: "Perfume Gift Set", price: 2499, quantity: 1, image: "/products/perfume.png" },
+        { productId: "placeholder", name: "Perfume Gift Set", price: 2499, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 2499,
       shipping: 0,
@@ -480,7 +480,7 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: deletedUser.name,
       userEmail: deletedUser.email,
       items: [
-        { productId: "placeholder", name: "Smart LED TV 55\"", price: 39999, quantity: 1, image: "/products/tv.png" },
+        { productId: "placeholder", name: "Smart LED TV 55\"", price: 39999, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 39999,
       shipping: 0,
@@ -503,8 +503,8 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: rahulUser.name,
       userEmail: rahulUser.email,
       items: [
-        { productId: "placeholder", name: "Smartphone Pro Max", price: 79999, quantity: 1, image: "/products/smartphone.png" },
-        { productId: "placeholder", name: "Wireless Earbuds Pro", price: 2499, quantity: 1, image: "/products/earbuds.png" },
+        { productId: "placeholder", name: "Smartphone Pro Max", price: 79999, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+        { productId: "placeholder", name: "Wireless Earbuds Pro", price: 2499, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 82498,
       shipping: 0,
@@ -527,8 +527,8 @@ const createOrders = (userMap: Map<string, { id: string; name: string; email: st
       userName: testUser.name,
       userEmail: testUser.email,
       items: [
-        { productId: "placeholder", name: "Cozy Throw Blanket", price: 999, quantity: 1, image: "/products/blanket.png" },
-        { productId: "placeholder", name: "Scented Candle Set", price: 599, quantity: 2, image: "/products/candles.png" },
+        { productId: "placeholder", name: "Cozy Throw Blanket", price: 999, quantity: 1, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+        { productId: "placeholder", name: "Scented Candle Set", price: 599, quantity: 2, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
       ],
       subtotal: 2197,
       shipping: 50,
@@ -885,8 +885,8 @@ async function seedDatabase() {
     // Clear all collections
     console.log("🗑️  Clearing existing data...")
     const collections = [
-      "categories", "products", "users", "orders", "banners", 
-      "coupons", "reviews", "addresses", "loginActivity", 
+      "categories", "products", "users", "orders", "banners",
+      "coupons", "reviews", "addresses", "loginActivity",
       "blockedEmails", "contactMessages"
     ]
     for (const col of collections) {
@@ -907,7 +907,7 @@ async function seedDatabase() {
       updatedAt: new Date(),
     }))
     const insertedProducts = await db.collection("products").insertMany(productsWithDates)
-    
+
     // Create product slug -> id map
     const productMap = new Map<string, string>()
     const productDocs = await db.collection("products").find({}).toArray()
@@ -938,7 +938,7 @@ async function seedDatabase() {
       }))
     )
     await db.collection("users").insertMany(usersWithHash)
-    
+
     // Create user email -> {id, name} map
     const userMap = new Map<string, { id: string; name: string; email: string }>()
     const userDocs = await db.collection("users").find({}).toArray()
@@ -1025,7 +1025,7 @@ async function seedDatabase() {
     console.log("\n═══════════════════════════════════════════════════════════")
     console.log("🎉 DATABASE SEEDING COMPLETED!")
     console.log("═══════════════════════════════════════════════════════════\n")
-    
+
     console.log("📊 Summary:")
     console.log(`   • Categories:        ${categories.length}`)
     console.log(`   • Products:          ${products.length}`)
@@ -1038,7 +1038,7 @@ async function seedDatabase() {
     console.log(`   • Login Activities:  ${loginActivities.length}`)
     console.log(`   • Blocked Emails:    ${blockedEmails.length}`)
     console.log(`   • Contact Messages:  ${contactMessages.length}`)
-    
+
     console.log("\n👥 User States Covered:")
     console.log("   • Active & Verified (can login with password/OTP)")
     console.log("   • Unverified (can login with password only)")
@@ -1046,14 +1046,14 @@ async function seedDatabase() {
     console.log("   • Blocked (cannot login)")
     console.log("   • Deleted - Self (soft deleted, email blocked)")
     console.log("   • Deleted - Admin (soft deleted, email blocked)")
-    
+
     console.log("\n📦 Order Statuses Covered:")
     console.log("   • Placed (pending)")
     console.log("   • Processing")
     console.log("   • Shipped")
     console.log("   • Delivered")
     console.log("   • Cancelled")
-    
+
     console.log("\n🔐 Test Accounts:")
     console.log("   ┌─────────────────────────────────────────────────────────┐")
     console.log("   │ Role     │ Email                    │ Password          │")
@@ -1067,7 +1067,7 @@ async function seedDatabase() {
     console.log("   │ Suspend. │ suspended@example.com    │ (cannot login)    │")
     console.log("   │ Blocked  │ blocked@example.com      │ (cannot login)    │")
     console.log("   └─────────────────────────────────────────────────────────┘")
-    
+
     console.log("\n🎟️  Active Coupons:")
     console.log("   • WELCOME10 - 10% off (min ₹500)")
     console.log("   • FLAT200   - ₹200 off (min ₹1500)")
@@ -1076,7 +1076,7 @@ async function seedDatabase() {
     console.log("   • VIP50     - 50% off (min ₹5000, limited)")
     console.log("   • NEWYEAR30 - 30% off (min ₹3000)")
     console.log("   • FLASH500  - ₹500 off (min ₹4000, expires soon)")
-    
+
     console.log("\n⚠️  Low Stock Products:")
     console.log("   • Wireless Earbuds Pro (3 left)")
     console.log("   • Formal Blazer (2 left)")
@@ -1093,3 +1093,8 @@ async function seedDatabase() {
 }
 
 seedDatabase()
+
+
+
+
+
